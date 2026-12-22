@@ -1,0 +1,15 @@
+services:
+  mcp:
+    build:
+      context: ..
+      dockerfile: self-hosted/Dockerfile
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:8787:8787"
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m

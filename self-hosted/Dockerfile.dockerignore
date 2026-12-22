@@ -1,0 +1,8 @@
+**
+!package.json
+!package-lock.json
+!self-hosted/
+self-hosted/*
+!self-hosted/source.mjs
+!self-hosted/server.mjs
+!self-hosted/check.mjs
